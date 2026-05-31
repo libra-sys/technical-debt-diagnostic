@@ -1,0 +1,63 @@
+{
+  "language_thresholds": {
+    ".py": {
+      "long_function_lines": 50,
+      "max_params": 5,
+      "max_nesting_depth": 4,
+      "god_class_lines": 500,
+      "god_class_methods": 20
+    },
+    ".js": {
+      "long_function_lines": 50,
+      "max_params": 5,
+      "max_nesting_depth": 4,
+      "god_class_lines": 400,
+      "god_class_methods": 20
+    },
+    ".java": {
+      "long_function_lines": 80,
+      "max_params": 7,
+      "max_nesting_depth": 5,
+      "god_class_lines": 600,
+      "god_class_methods": 25
+    },
+    ".go": {
+      "long_function_lines": 40,
+      "max_params": 5,
+      "max_nesting_depth": 4,
+      "god_class_lines": 300,
+      "god_class_methods": 15
+    }
+  },
+  "severity_weights": {
+    "CRITICAL": 20,
+    "HIGH": 5,
+    "MEDIUM": 2,
+    "LOW": 1
+  },
+  "priority_map": {
+    "CRITICAL": "P0",
+    "HIGH": "P1",
+    "MEDIUM": "P2",
+    "LOW": "P3"
+  },
+  "health_grade_thresholds": {
+    "A": 80,
+    "B": 60,
+    "C": 40,
+    "D": 0
+  },
+  "scan": {
+    "skip_dirs": [".git", "node_modules", "__pycache__", ".venv", "dist", "build", "vendor"],
+    "max_file_size_kb": 500,
+    "include_security_scan": true,
+    "include_dependency_scan": true,
+    "dependency_files": ["package.json", "requirements.txt", "pom.xml", "go.mod", "Gemfile"]
+  },
+  "report": {
+    "roadmap_sprints": 6,
+    "sprint_weeks": 2,
+    "include_cost_quantification": true,
+    "security_disclaimer": "安全漏洞识别基于静态代码分析，需配合专业工具验证（Snyk/OWASP）"
+  }
+}
